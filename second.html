@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second push to GitHub</title>
+<style>
+  :root{
+    --bg:#171a33;
+    --panel:#20244a;
+    --bar:#2a2f5e;
+    --text:#e6e8ff;
+    --muted:#9aa3d6;
+    --pink:#ff8fab;
+    --yellow:#ffd166;
+    --cyan:#7bdff2;
+    --mint:#b8f2a8;
+    --line:#343a73;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Segoe UI",system-ui,sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+  }
+  main{width:100%;max-width:640px}
+  h1{
+    font-size:clamp(1.6rem,5vw,2.4rem);
+    font-weight:700;
+    letter-spacing:-.5px;
+    margin-bottom:6px;
+  }
+  .sub{color:var(--muted);margin-bottom:24px;font-size:.95rem}
+  .window{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+  }
+  .bar{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    background:var(--bar);
+    padding:10px 14px;
+    font-size:.85rem;
+    color:var(--muted);
+  }
+  .dot{width:11px;height:11px;border-radius:50%}
+  .dot:nth-child(1){background:var(--pink)}
+  .dot:nth-child(2){background:var(--yellow)}
+  .dot:nth-child(3){background:var(--mint)}
+  .bar span{margin-left:8px}
+  pre{
+    padding:20px 18px;
+    overflow-x:auto;
+    font-family:Consolas,"Courier New",monospace;
+    font-size:1rem;
+    line-height:1.8;
+  }
+  .ln{color:#5b63a3;display:inline-block;width:2ch;margin-right:2ch;text-align:right;user-select:none}
+  .k{color:var(--pink)}
+  .i{color:var(--cyan)}
+  .s{color:var(--yellow)}
+  .p{color:var(--muted)}
+  .out{
+    margin-top:16px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:14px 18px;
+    font-family:Consolas,"Courier New",monospace;
+  }
+  .out small{display:block;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;margin-bottom:6px}
+  .out code{color:var(--mint);font-size:1.05rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Second push to GitHub</h1>
+  <p class="sub">A small C program, saved and pushed from VS Code.</p>
+
+  <div class="window">
+    <div class="bar">
+      <i class="dot"></i><i class="dot"></i><i class="dot"></i>
+      <span>main.c</span>
+    </div>
+<pre><span class="ln">1</span><span class="i">#include</span> <span class="s">&lt;stdio.h&gt;</span>
+<span class="ln">2</span>
+<span class="ln">3</span><span class="k">int</span> main() <span class="p">{</span>
+<span class="ln">4</span>    printf(<span class="s">"second push to github"</span>)<span class="p">;</span>
+<span class="ln">5</span>    <span class="k">return</span> 0<span class="p">;</span>
+<span class="ln">6</span><span class="p">}</span></pre>
+  </div>
+
+  <div class="out">
+    <small>Output</small>
+    <code>second push to github</code>
+  </div>
+</main>
+</body>
+</html>
